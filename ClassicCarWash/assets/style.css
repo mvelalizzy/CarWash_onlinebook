@@ -1,0 +1,429 @@
+
+    body {
+      margin: 0;
+      font-family: 'Barlow', sans-serif;
+      background: #ffffff;
+      color: #202C45;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: #f8f8f8;
+      padding: 10px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+    }
+    .top-bar .left span {
+      margin-right: 20px;
+    }
+    .top-bar .right a {
+      margin-left: 15px;
+      text-decoration: none;
+      color: #202C45;
+      font-weight: 500;
+    }
+    .top-bar .right a:hover {
+      color: #E81C2E;
+    }
+
+    /* Navigation */
+    nav {
+      background: #202C45;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .logo {
+      color: #ffffff;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav ul li a:hover {
+      color: #E81C2E;
+    }
+    .btn-appointment {
+      background: #E81C2E;
+      color: #ffffff;
+      padding: 8px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .btn-appointment:hover {
+      background: #ffffff;
+      color: #E81C2E;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('assets/images/hero.jpg') no-repeat center center/cover;
+      height: 500px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #ffffff;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 600px;
+    }
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+    .hero a {
+      background: #E81C2E;
+      color: #ffffff;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      margin: 5px;
+    }
+    .hero a:hover {
+      background: #ffffff;
+      color: #E81C2E;
+    }
+
+    /* Footer */
+    footer {
+      background: #202C45;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  .resized-image {
+  width: 500px;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+/*register*/
+    .register-box {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 400px;
+      margin: 80px auto;
+      text-align: center;
+    }
+
+    .register-box h1 {
+      color: #E81C2E;
+      margin-bottom: 20px;
+      font-size: 26px;
+    }
+
+    .register-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #202C45;
+      border-radius: 4px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .register-box input:focus {
+      border-color: #E81C2E;
+      box-shadow: 0 0 5px rgba(232,28,46,0.5);
+    }
+
+    .register-box button {
+      background: #202C45;
+      color: #ffffff;
+      padding: 10px;
+      border: none;
+      width: 100%;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 15px;
+      margin-top: 10px;
+    }
+
+    .register-box button:hover {
+      background: #E81C2E;
+    }
+ 
+  
+/*login*/
+    .login-box {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 350px;
+      margin: 80px auto;
+      text-align: center;
+    }
+
+    .login-box h1 {
+      color: #E81C2E;
+      margin-bottom: 10px;
+      font-size: 26px;
+    }
+
+    .login-box p {
+      font-size: 14px;
+      color: #202C45;
+      margin-bottom: 20px;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #202C45;
+      border-radius: 4px;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .login-box input:focus {
+      border-color: #E81C2E;
+      box-shadow: 0 0 5px rgba(232,28,46,0.5);
+    }
+
+    .login-box button {
+      background: #202C45;
+      color: #ffffff;
+      padding: 10px;
+      border: none;
+      width: 100%;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 15px;
+      margin-top: 10px;
+    }
+
+    .login-box button:hover {
+      background: #E81C2E;
+    }
+
+    .login-box .link {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .login-box .link a {
+      color: #E81C2E;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    /*adminlogin*/
+   
+    .adminlogin-box {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 350px;
+      margin: 80px auto;
+      text-align: center;
+    }
+
+    .adminlogin-box h1 {
+      color: #E81C2E;
+      margin-bottom: 10px;
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    .adminlogin-box p {
+      font-size: 14px;
+      color: #202C45;
+      margin-bottom: 20px;
+    }
+
+    .adminlogin-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #202C45;
+      border-radius: 4px;
+      outline: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .adminlogin-box input:focus {
+      border-color: #E81C2E;
+      box-shadow: 0 0 5px rgba(232,28,46,0.5);
+    }
+
+    .adminlogin-box button {
+      background: #202C45;
+      color: #ffffff;
+      padding: 10px;
+      border: none;
+      width: 100%;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 15px;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .adminlogin-box button:hover {
+      background: #E81C2E;
+    }
+
+    .adminlogin-box .error {
+      color: #E81C2E;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+    body {
+  font-family: 'Barlow', sans-serif;
+  background: #3a6783;
+  color: #202C45;
+  padding: 40px;
+}
+
+p,h1,h2, h3 {
+  color: #c4b9b9;
+  text-align: center;
+}
+
+form {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  max-width: 500px;
+  margin: 0 auto 40px auto;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #202C45;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+form button {
+  background: #202C45;
+  color: #ffffff;
+  padding: 10px;
+  border: none;
+  width: 100%;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+form button:hover {
+  background: #E81C2E;
+}
+
+.success, .error {
+  max-width: 500px;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.service-list {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #2b165a;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.service-list p {
+  margin: 10px 0;
+  font-size: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+.service-list p strong {
+  color: #E81C2E;
+}
+
+.back-btn {
+  display: block;
+  width: 200px;
+  margin: 30px auto;
+  text-align: center;
+  background: #202C45;
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.back-btn:hover {
+  background: #E81C2E;
+}
+
+ .back-btn {
+  display: block;
+  width: 200px;
+  margin: 30px auto;
+  text-align: center;
+  background: #202C45;   /* dark blue */
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background: #E81C2E;   /* red hover */
+}
+ 
+
+ 
